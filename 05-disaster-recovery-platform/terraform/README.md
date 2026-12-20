@@ -24,6 +24,20 @@ terraform/
 └── scripts/
 ```
 
+## Validate all three provider configurations
+
+From the repository root:
+
+```bash
+bash 05-disaster-recovery-platform/terraform/scripts/validate.sh
+```
+
+The script can be invoked by path from any working directory. It checks
+formatting without rewriting source, installs providers with backend
+initialization disabled, and validates each configuration. It does not plan
+or deploy resources. Provider installation may need network access and may
+write local provider cache and lock files.
+
 ## Recommended workflow
 
 ```bash
